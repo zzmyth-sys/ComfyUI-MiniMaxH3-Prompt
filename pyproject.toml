@@ -1,0 +1,9 @@
+[project]
+name = "ComfyUI-MiniMaxH3-Prompt"
+description = "MiniMax H3 多模式视频提示词扩写与规范化节点（面向 Qwen3.5 系文本模型）"
+version = "0.1.0"
+dependencies = []
+
+[tool.comfy]
+DisplayName = "ComfyUI-MiniMaxH3-Prompt"
+includes = []
